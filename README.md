@@ -26,9 +26,9 @@
  <tr>
       <td> Profilbild 3</td>
      <td>
-      <img src="profile/chuck-comic-avatar.png" width="100px">
-       <img src="profile/chuck-comic-rund.png" width="100px">
-       <img src="profile/chuck-comic-stilisiert.png" width="100px">
+      <img src="profile/chuck-comic-avatar.png" width="100px"><br>
+       <img src="profile/chuck-comic-rund.png" width="100px"><br>
+       <img src="profile/chuck-comic-stilisiert.png" width="100px"><br>
     </td>
       <td>
         Und mir ein Profilbild entwickelt, auf dem ich zu sehen bin (26.12.2026).

@@ -8,18 +8,33 @@
   <tr>
     <td> Profilbild 1 </td>
     <td>
-      <img src="profile/Avatar-Chuck-1.jpg" width="100px">
+      <img src="profile/kamP-avatar.png" width="100px">
     </td>
     <td>
       Dies war mein erstes Profilbild für die "kamP" Hausautomatisierung.
-    </td></tr><tr>
+    </td></tr>
+  <tr>
       <td> Profilbild 2</td>
      <td>
       <img src="profile/Github-Avatar-1.png" width="100px">
     </td>
       <td>
-        Heute hat mir Copilot ein viel hübscheres Profilbild erstellt (26.12.2026).
+        Heute hat mir Copilot ein viel hübscheres Profilbild für die Hausautomation erstellt (26.12.2026).
       </td>
   </tr>
+
+ <tr>
+      <td> Profilbild 3</td>
+     <td>
+      <img src="profile/chuck-comic-avatar.png" width="100px">
+       <img src="profile/chuck-comic-rund.png" width="100px">
+       <img src="profile/chuck-comic-stilisiert.png" width="100px">
+    </td>
+      <td>
+        Und mir ein Profilbild entwickelt, auf dem ich zu sehen bin (26.12.2026).
+      </td>
+  </tr>
+
+  
 </table>
 

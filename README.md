@@ -8,7 +8,7 @@
   <tr>
     <td> Profilbild 1 </td>
     <td>
-      <img src="profile/kamP-avatar.png" width="100px">
+      <img src="profile/Github-Avatar-2.png" width="100px">
     </td>
     <td>
       Dies war mein erstes Profilbild für die "kamP" Hausautomatisierung.
@@ -27,8 +27,8 @@
       <td> Profilbild 3</td>
      <td>
       <img src="profile/chuck-comic-avatar.png" width="100px"><br>
-       <img src="profile/chuck-comic-rund.png" width="100px"><br>
        <img src="profile/chuck-comic-stilisiert.png" width="100px"><br>
+       <img src="profile/chuck-comic-rund.png" width="100px"><br>
     </td>
       <td>
         Und mir ein Profilbild entwickelt, auf dem ich zu sehen bin (26.12.2026).

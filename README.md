@@ -16,7 +16,7 @@
   <tr>
       <td> Profilbild 2</td>
      <td>
-      <img src="profile/Github-Avatar-1.png" width="100px">
+      <img src="profile/Github-Avatar-1-500x500.png" width="100px">
     </td>
       <td>
         Heute hat mir Copilot ein viel hübscheres Profilbild für die Hausautomation erstellt (26.12.2026).
@@ -26,9 +26,9 @@
  <tr>
       <td> Profilbild 3</td>
      <td>
-      <img src="profile/chuck-comic-avatar.png" width="100px"><br>
-       <img src="profile/chuck-comic-stilisiert.png" width="100px"><br>
-       <img src="profile/chuck-comic-rund.png" width="100px"><br>
+      <img src="profile/chuck-comic-avatar-500x500.png" width="100px"><br>
+       <img src="profile/chuck-comic-stilisiert-500x500.png" width="100px"><br>
+       <img src="profile/chuck-comic-rund-500x500.png" width="100px"><br>
     </td>
       <td>
         Und mir ein Profilbild entwickelt, auf dem ich zu sehen bin (26.12.2026).
